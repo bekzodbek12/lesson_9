@@ -1,0 +1,18 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 60px;
+}
+.logo {
+  font-size: 24px;
+  font-weight: 600;
+}
+.nav {
+  display: flex;
+  gap: 25px;
+}
+.nav .link {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+}
